@@ -1,9 +1,9 @@
-import './App.css'
+import styles from './App.module.css'
 
 function App() {
   return (
     <div>
-      <h1>hello world</h1>
+      <h1 className={styles.heading}>hello world</h1>
     </div>
   )
 }
