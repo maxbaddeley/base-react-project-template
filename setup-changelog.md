@@ -1,3 +1,4 @@
+npm create vite@latest (typescript, react complier)
 git init
 git push to origin repo
 npm install -D vitest
@@ -12,3 +13,10 @@ add lint-staged to package.json
 add npx lint-staged to husky
 npm i -D eslint-config-prettier
 add eslintConfigPrettier to eslint.config.js
+
+//references
+https://vite.dev/
+https://vitest.dev/guide/
+https://prettier.io/docs/install
+https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x
+https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom
