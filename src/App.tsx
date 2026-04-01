@@ -1,11 +1,12 @@
 import styles from './App.module.css'
-import { Button } from './components/button/button'
+
+import { Button } from '@/components'
 
 function App() {
   return (
-    <div>
-      <h1 className={styles.heading}>hello world!</h1>
+    <div className={styles.app}>
       <Button />
+      <h1 className={styles.heading}>Heeeeey!</h1>
     </div>
   )
 }

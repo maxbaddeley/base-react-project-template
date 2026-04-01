@@ -6,7 +6,7 @@
   /*
   Setting the font size to 62.5% makes it easier to work with rem units, as 1rem will equal 10px (62.5% of the default 16px). This allows for more intuitive scaling of elements based on the root font size.
   */
-  font-size: 62.5%;
+  /* font-size: 62.5%; */
 }
 
 /* ============================================
