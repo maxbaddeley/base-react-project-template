@@ -23,10 +23,14 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
+
+    /* Aliasing */
     "baseUrl": "./",
     "paths": {
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src"]
+  //"include": ["src", "src/config/tests/setupTests.ts", "mockServiceWorker.js", "__mocks__"],
+  "include": ["src", "src/config/tests/setup.ts"],
+  "exclude": ["node_modules", "dist"]
 }
