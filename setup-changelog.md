@@ -1,28 +1,44 @@
-npm create vite@latest (typescript, react complier)
-git init
-git push to origin repo
-npm install -D vitest
--create test script
--create happy test
--npm run test -- happy.test.tsx
-npm install --save-dev --save-exact prettier
-add prettierrc file
-(manual setting in ctrl+, vs code add format on save and formatter to prettier)
-npm install --save-dev husky lint-staged
-add lint-staged to package.json
-add npx lint-staged to husky
-npm i -D eslint-config-prettier
-add eslintConfigPrettier to eslint.config.js
+# Setup Notes
 
-added global styles
-add aliasing to typescript and vite config to use '@/x' convention
-add component folder with convention to export components
-add example of button component using css module and global styles
+## Project Initialization
 
-//references
-https://vite.dev/
-https://vitest.dev/guide/
-https://prettier.io/docs/install
-https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x
-https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom
-https://www.eslint-react.xyz/docs/getting-started/typescript
+- `npm create vite@latest` (TypeScript, React compiler)
+- `git init`
+- `git push` to origin repo
+
+## Testing Setup
+
+- `npm install -D vitest`
+- Create test script
+- Create happy test
+- `npm run test -- happy.test.tsx`
+
+## Code Formatting
+
+- `npm install --save-dev --save-exact prettier`
+- Add `.prettierrc` file
+- Configure VS Code: Enable format on save and set Prettier as formatter
+
+## Git Hooks & Linting
+
+- `npm install --save-dev husky lint-staged`
+- Add `lint-staged` to `package.json`
+- Add `npx lint-staged` to husky pre-commit hook
+- `npm i -D eslint-config-prettier`
+- Add `eslintConfigPrettier` to `eslint.config.js`
+
+## Styling & Components
+
+- Add global styles
+- Configure path aliasing in TypeScript and Vite config (`@/x` convention)
+- Create component folder with export conventions
+- Add example Button component using CSS modules and global styles
+
+## References
+
+- https://vite.dev/
+- https://vitest.dev/guide/
+- https://prettier.io/docs/install
+- https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x
+- https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom
+- https://www.eslint-react.xyz/docs/getting-started/typescript
