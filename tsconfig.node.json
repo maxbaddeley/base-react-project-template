@@ -23,7 +23,7 @@
     "noUncheckedSideEffectImports": true,
 
     /* Aliases */
-    "baseUrl": "./",
+    // https://github.com/microsoft/TypeScript/issues/62207
     "paths": {
       "@/*": ["./src/*"]
     }

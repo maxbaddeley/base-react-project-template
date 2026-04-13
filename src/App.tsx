@@ -6,7 +6,7 @@ function App() {
   return (
     <div className={styles.app}>
       <Button />
-      <h1 className={styles.heading}>Heeeeey!</h1>
+      <h1 className={styles.heading}>Heeeey Universe!</h1>
     </div>
   )
 }
