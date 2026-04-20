@@ -1,12 +1,10 @@
 import styles from './App.module.css'
-
-import { Button } from '@/components'
+import OnboardingForm from './features/onboarding/onboarding-form'
 
 function App() {
   return (
     <div className={styles.app}>
-      <Button />
-      <h1 className={styles.heading}>Heeeey Universe!</h1>
+      <OnboardingForm/>
     </div>
   )
 }
