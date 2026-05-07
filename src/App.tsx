@@ -1,14 +1,8 @@
 import styles from './App.module.css'
-
-import { Button } from '@/components'
+import { Tasks } from './features/tasks/Tasks'
 
 function App() {
-  return (
-    <div className={styles.app}>
-      <Button />
-      <h1 className={styles.heading}>Heeeey Universe!</h1>
-    </div>
-  )
+  return <div className={styles.app}><Tasks /></div>
 }
 
 export default App
